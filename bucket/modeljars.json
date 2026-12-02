@@ -1,12 +1,12 @@
 {
-  "version": "0.1.78",
+  "version": "0.1.82",
   "description": "Discover and securely prefetch qualified local AI models",
   "homepage": "https://modeljars.org",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ModelJars/modeljars/releases/download/v0.1.78/modeljars-windows-x86_64.exe",
-      "hash": "ad3f67daba5177e687e8241d68aaa8967b183d3ae5c21661837664e286a10879",
+      "url": "https://github.com/ModelJars/modeljars/releases/download/v0.1.82/modeljars-windows-x86_64.exe",
+      "hash": "428a29f9d52b94f94e8a05ced2aca93437eb5873d2c42bff70987464db21ba5c",
       "bin": [["modeljars-windows-x86_64.exe", "modeljars"]]
     }
   },

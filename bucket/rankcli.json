@@ -1,12 +1,12 @@
 {
-  "version": "0.0.73",
+  "version": "0.0.74",
   "description": "Ship code, get ranked - SEO/GEO audits for CI/CD",
   "homepage": "https://rankcli.dev",
   "license": "FSL-1.1-MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/integrallis/rankcli/releases/download/v0.0.73/rankcli-windows-x86_64.exe",
-      "hash": "eb2a6f051eda4883fef16e09e1ce6f649770ebb19737f9bb8d682122b64d20c2",
+      "url": "https://github.com/integrallis/rankcli/releases/download/v0.0.74/rankcli-windows-x86_64.exe",
+      "hash": "f146ccfd6b9619b40bde7e06388609bc5121faf54a6848c0a75fb0e5d5cdf1e3",
       "bin": [["rankcli-windows-x86_64.exe", "rankcli"]]
     }
   },

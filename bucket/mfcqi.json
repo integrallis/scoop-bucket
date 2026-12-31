@@ -1,12 +1,12 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Multi-Factor Code Quality Index for Java codebases",
   "homepage": "https://github.com/integrallis/mfcqi-java",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/integrallis/mfcqi-java/releases/download/v0.8.0/mfcqi-windows-x86_64.exe",
-      "hash": "3d12a0dc5e3eafd86488b08085a1156839ee6f8f476ef26ef54a2705b8b1b789",
+      "url": "https://github.com/integrallis/mfcqi-java/releases/download/v0.9.0/mfcqi-windows-x86_64.exe",
+      "hash": "d2e0b24e4a186a334bce77276b6c6592ad52f16567f664bb1514ed70bd60fc4e",
       "bin": [["mfcqi-windows-x86_64.exe", "mfcqi"]]
     }
   },

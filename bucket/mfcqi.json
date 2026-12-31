@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/integrallis/mfcqi-java/releases/download/v0.9.0/mfcqi-windows-x86_64.exe",
-      "hash": "d2e0b24e4a186a334bce77276b6c6592ad52f16567f664bb1514ed70bd60fc4e",
+      "hash": "e6df04da87517669bda570c2d9fec3a697d386c5ca9c339cf6dc864df61755c0",
       "bin": [["mfcqi-windows-x86_64.exe", "mfcqi"]]
     }
   },
